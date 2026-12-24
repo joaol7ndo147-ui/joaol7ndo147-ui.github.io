@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasam — abrindo…</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a0a0a;color:#fff;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  .box{max-width:420px}
+  h1{font-size:28px;margin:0 0 8px}
+  h1 span{color:#1ed760}
+  p{color:#b3b3b3;font-size:15px;line-height:1.5}
+  .btn{display:block;margin:14px auto 0;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,#1ed760,#14833b);color:#fff;text-decoration:none;font-weight:700;font-size:16px;max-width:320px}
+  .btn.ghost{background:#1a1a1a;border:1px solid rgba(255,255,255,.2);color:#fff}
+  .spin{width:32px;height:32px;border:3px solid #1a1a1a;border-top-color:#1ed760;border-radius:50%;margin:0 auto 18px;animation:sp 1s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  small{color:#7a7a7a;font-size:12px}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="spin"></div>
+  <h1>Abrindo no <span>Yasam</span>…</h1>
+  <p id="msg">Se o Yasam estiver instalado, a música abre dentro do app.</p>
+  <a class="btn" id="ytm" href="https://music.youtube.com">Ouvir no YouTube Music</a>
+  <a class="btn ghost" id="deep" href="#">Abrir no Yasam</a>
+  <p><small>Sem o Yasam instalado, ouça a música no YouTube Music pelo botão acima.</small></p>
+</div>
+<script>
+(function () {
+  // Caminho: /yasam-links/track/<id>, /playlist/<id>?t=<primeira música>,
+  // /jam/<código> (festa) ou /shared/<código> (playlist a dois) — 5.6:
+  // o convite da Jam é link https clicável; aqui o botão grande abre o
+  // app direto na festa (yasam://jam/<código>).
+  var parts = location.pathname.split('/').filter(Boolean);
+  var kind = ['playlist', 'jam', 'shared'].indexOf(parts[1]) >= 0 ? parts[1] : 'track';
+  var id = parts[2] ? decodeURIComponent(parts[2]) : '';
+  if (kind === 'jam') id = id.toUpperCase();
+  var q = new URLSearchParams(location.search);
+  var firstTrack = q.get('t') || '';
+  var ytmId = kind === 'track' ? id : firstTrack;
+  var deep = 'yasam://' + kind + '/' + encodeURIComponent(id);
+  var ytm = ytmId ? 'https://music.youtube.com/watch?v=' + encodeURIComponent(ytmId) : 'https://music.youtube.com';
+  var ytmBtn = document.getElementById('ytm');
+  var deepBtn = document.getElementById('deep');
+  ytmBtn.href = ytm;
+  deepBtn.href = deep;
+  if (kind === 'jam' || kind === 'shared') {
+    ytmBtn.style.display = 'none';
+    deepBtn.className = 'btn';
+    deepBtn.textContent = kind === 'jam' ? '🎉 Entrar na festa no Yasam' : '👥 Entrar na playlist a dois no Yasam';
+    document.querySelector('h1').innerHTML = kind === 'jam' ? 'Festa no <span>Yasam</span> 🎉' : 'Playlist a dois no <span>Yasam</span>';
+    document.getElementById('msg').textContent = 'Toque no botão para entrar direto no app. Código: ' + id;
+    document.querySelector('small').textContent = 'Sem o Yasam instalado, instale o app e entre com o código acima.';
+  } else {
+    document.getElementById('msg').textContent = kind === 'playlist'
+      ? 'Se o Yasam estiver instalado, a playlist abre dentro do app.'
+      : 'Se o Yasam estiver instalado, a música abre dentro do app.';
+  }
+  if (id) {
+    // Tenta abrir o app sem sair da página (iframe escondido): se não
+    // houver app, a página continua aqui com os botões de fallback.
+    var f = document.createElement('iframe');
+    f.style.display = 'none';
+    f.src = deep;
+    document.body.appendChild(f);
+  }
+})();
+</script>
+</body>
+</html>

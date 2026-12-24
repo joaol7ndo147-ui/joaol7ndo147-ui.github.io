@@ -1,0 +1,386 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v88",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v87",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v86",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v85",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v84",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v83",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v82",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v81",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v80",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v79",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v78",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v77",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v76",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v75",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v74",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v73",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v72",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.yasam.v71",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v70",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v69",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v68",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v67",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v66",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v65",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v64",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v63",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v62",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v61",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v60",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v59",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v58",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sonora.v57",
+      "sha256_cert_fingerprints": [
+        "B2:E6:15:CB:56:78:6A:EE:7B:CE:7D:79:C1:7A:AE:22:8B:31:51:A5:09:70:76:36:DF:75:E2:68:B8:7C:3E:65"
+      ]
+    }
+  }
+]
